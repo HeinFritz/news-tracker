@@ -1,0 +1,19 @@
+#Enviroments variables
+.env
+
+__pycache__/ 
+*.pyc
+*.pyo 
+
+*.db 
+*.sqlite 
+
+logs/
+*.log 
+
+venv/ 
+env/ 
+
+.vscode/ 
+.idea/ 
+
